@@ -1,0 +1,49 @@
+EduNova API REST
+================
+Base URL: https://TU-DOMINIO.com/api/v1
+
+Públicas
+POST /register
+POST /login
+POST /forgot-password
+GET  /courses
+GET  /courses/{id}
+GET  /certificates/verify/{code}
+
+Privadas
+POST /logout
+GET  /me
+PUT  /me
+PUT  /me/password
+GET  /dashboard
+
+Alumno
+GET  /student/enrollments
+GET  /student/courses/{id}
+POST /student/courses/{id}/enroll
+GET  /student/courses/{course}/lessons/{lesson}
+POST /student/courses/{course}/lessons/{lesson}/complete
+POST /student/courses/{id}/review
+GET  /student/courses/{id}/certificate
+GET  /student/certificates
+
+Profesor
+GET  /teacher/courses
+GET  /teacher/courses/{id}
+POST /teacher/courses/{id}/sections
+POST /teacher/sections/{id}/lessons
+
+Admin
+GET  /admin/teachers
+POST /admin/teachers
+GET  /admin/courses
+POST /admin/courses
+GET  /admin/reports
+
+Login ejemplo
+POST /api/v1/login
+{
+  "email": "luisangell8336@gmail.com",
+  "password": "Sparta 117",
+  "device_name": "android"
+}

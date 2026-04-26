@@ -1,0 +1,41 @@
+INSTRUCCIONES RÁPIDAS HOSTINGER - EDUNOVA
+
+1) En Hostinger crea o usa esta base de datos:
+   DB_DATABASE=u927665171_escuela
+   DB_USERNAME=u927665171_luisangell8336
+   DB_PASSWORD=Sparta092555
+   DB_HOST=localhost
+   DB_PORT=3306
+
+2) Entra a phpMyAdmin de Hostinger, selecciona la base de datos y pega el contenido de:
+   SQL_DIRECTO_HOSTINGER.sql
+   en la pestaña SQL.
+
+3) Sube la carpeta laravel_app al mismo nivel que public_html.
+
+4) Entra a la carpeta public_html de este ZIP y copia su contenido dentro del public_html real del sitio.
+
+5) IMPORTANTE:
+   Este proyecto sigue siendo Laravel real. Necesita la carpeta vendor.
+   Si tu ZIP local no tiene vendor, primero en tu PC ejecuta:
+      composer install --no-dev --optimize-autoloader
+
+   Luego vuelve a subir la carpeta laravel_app completa con vendor incluido.
+
+6) Si sale error de permisos, revisa:
+   laravel_app/storage
+   laravel_app/bootstrap/cache
+
+7) Acceso inicial:
+   admin: luisangell8336@gmail.com
+   contraseña: Sparta 117
+
+8) Profesor demo:
+   profesor@edunova.local
+   contraseña: Profesor123!
+
+
+API incluida:
+- Ruta base: /api/v1
+- Usa Bearer Token
+- Consulta API_DOCS.txt para ver endpoints
